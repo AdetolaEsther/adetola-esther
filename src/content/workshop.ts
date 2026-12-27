@@ -135,26 +135,46 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/AdetolaEsther/Habitat",
   },
   {
-    id: "velora",
-    title: "Velora Expense Tracker",
-    kind: "Personal Project",
-    year: "2025",
+    id: "sheylightdey",
+    title: "SheyLightDey",
+    kind: "Civic Tech / Personal Project",
+    year: "2026",
     summary:
-      "A personal finance dashboard for tracking expenses, managing budgets, and monitoring financial activity, with authentication workflows and Google Calendar reminders.",
+      "A community-powered electricity tracking platform built to help Lagos residents check power availability in their areas before making plans. Combines location-based light updates, community reports, and area-level reliability insights to make electricity information more accessible.",
     role:
-      "Developed the expense tracking interface and integrated supporting authentication and calendar functionality.",
+      "Designed and developed the platform experience, focusing on area-based electricity reporting, community engagement, and accessible power status information.",
     stack: [
       "Next.js",
-      "JavaScript",
-      "HTML",
-      "Figma",
-      "Google API",
-      "bcryptjs",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "REST APIs",
     ],
-    image: "/velora expense tracker.png",
-    url: "https://velora-expense-tracker.vercel.app/",
-    repoUrl: "https://github.com/AdetolaEsther/Velora-Expense-Tracker",
+    image: "/sheylightdey.png",
+    url: "",
+    repoUrl: "https://github.com/AdetolaEsther/sheylightdey",
   },
+  // {
+  //   id: "velora",
+  //   title: "Velora Expense Tracker",
+  //   kind: "Personal Project",
+  //   year: "2025",
+  //   summary:
+  //     "A personal finance dashboard for tracking expenses, managing budgets, and monitoring financial activity, with authentication workflows and Google Calendar reminders.",
+  //   role:
+  //     "Developed the expense tracking interface and integrated supporting authentication and calendar functionality.",
+  //   stack: [
+  //     "Next.js",
+  //     "JavaScript",
+  //     "HTML",
+  //     "Figma",
+  //     "Google API",
+  //     "bcryptjs",
+  //   ],
+  //   image: "/velora expense tracker.png",
+  //   url: "https://velora-expense-tracker.vercel.app/",
+  //   repoUrl: "https://github.com/AdetolaEsther/Velora-Expense-Tracker",
+  // },
   {
     id: "kanban",
     title: "Kanban Board",
@@ -193,49 +213,54 @@ export const projects: Project[] = [
     url: "https://digitfy.vercel.app/",
     repoUrl: "https://github.com/AdetolaEsther/digitfy",
   },
-  {
-    id: "aronke",
-    title: "Aronke Jewellery Store",
-    kind: "E-commerce",
-    year: "2024",
-    summary:
-      "A responsive jewellery storefront focused on product discovery, visual presentation, and a seamless shopping experience across devices.",
-    role:
-      "Developed the storefront interface and responsive shopping experience.",
-    stack: [
-      "Svelte",
-      "JavaScript",
-      "CSS",
-    ],
-    image: "/Screenshot 2026-05-29 at 11.51.26 AM.png",
-    url: "https://aronke-co.vercel.app/",
-    repoUrl: "https://github.com/AdetolaEsther/aderonke.co",
-  },
-  {
-    id: "nueve",
-    title: "Nueve Residences",
-    kind: "Clone / Study Piece",
-    year: "2026",
-    summary:
-      "A frontend recreation of the Nueve Residences website, a vacation apartment rental platform in Greece, exploring animation, responsive layouts, and interactive visual styling.",
-    role:
-      "Recreated the visual experience, responsive layouts, and interactive animations.",
-    stack: [
-      "HTML",
-      "Tailwind CSS",
-      "TypeScript",
-      "Next.js",
-      "Framer Motion",
-    ],
-    image: "/Screenshot 2026-01-15 at 11.45.06.png",
-    url: "https://nueve-animated-web-clone-c5x1.vercel.app",
-    repoUrl: "https://github.com/AdetolaEsther/nueve-animated-web-clone",
-  },
+
+  // {
+  //   id: "nueve",
+  //   title: "Nueve Residences",
+  //   kind: "Clone / Study Piece",
+  //   year: "2026",
+  //   summary:
+  //     "A frontend recreation of the Nueve Residences website, a vacation apartment rental platform in Greece, exploring animation, responsive layouts, and interactive visual styling.",
+  //   role:
+  //     "Recreated the visual experience, responsive layouts, and interactive animations.",
+  //   stack: [
+  //     "HTML",
+  //     "Tailwind CSS",
+  //     "TypeScript",
+  //     "Next.js",
+  //     "Framer Motion",
+  //   ],
+  //   image: "/Screenshot 2026-01-15 at 11.45.06.png",
+  //   url: "https://nueve-animated-web-clone-c5x1.vercel.app",
+  //   repoUrl: "https://github.com/AdetolaEsther/nueve-animated-web-clone",
+  // },
 ];
 
 
+
 export const experience: Experience[] = [
-  { id: "northstar", period: "2024 — Present", company: "Northstar Studio", role: "Senior Frontend Engineer", summary: "Leading frontend architecture and the shared component system across three core web applications, cutting bundle size by 28% and mentoring junior engineers." },
-  { id: "meridian", period: "2022 — 2024", company: "Meridian Labs", role: "Product Engineer", summary: "Built real-time collaborative workflows, GraphQL API integrations, and accessible data-dense interfaces in TypeScript and Next.js." },
-  { id: "folio", period: "2021 — 2022", company: "Folio Interactive", role: "Junior Software Engineer", summary: "Shipped editorial web experiences, custom interactive animations, and CMS-driven publishing tools for cultural and retail clients." },
+  {
+    id: "renda-mid",
+    period: "Feb 2026 — Present",
+    company: "Renda (Scale | usescale.app)",
+    role: "Mid-Level Frontend Engineer",
+    summary:
+      "Taking ownership of frontend engineering across the Scale platform, driving the redevelopment of existing applications and delivering new product features. Led the frontend implementation of a major platform redesign, rebuilding core interfaces and improving application structure, usability, and maintainability. Developed and deployed new features across business operations, financial workflows, client management, and internal tools. Worked closely with backend engineers and cross-functional teams to translate product requirements into scalable solutions, manage production releases, and maintain system reliability.",
+  },
+  {
+    id: "renda-frontend",
+    period: "Dec 2024 — Jan 2026",
+    company: "Renda (Scale | usescale.app)",
+    role: "Frontend Developer",
+    summary:
+      "Developed and maintained production applications across Admin, Business, Clients, Partners, and Fulfillment. Delivered new features and enhancements across CNG Requests, Repairs & Maintenance, Mpower, credit management, payment workflows, and internal operational tools. Implemented API integrations, reusable UI components, and application improvements while collaborating with backend engineers and product teams to ship reliable features.",
+  },
+  {
+    id: "renda-intern",
+    period: "Feb 2023 — Dec 2024",
+    company: "Renda (Fulfillment | 360.renda.co)",
+    role: "Frontend Developer Intern",
+    summary:
+      "Contributed to the development and maintenance of Renda's Fulfillment, Partners, Clients, and Admin applications. Supported the initial development of the company website and internal operational tools, improved client onboarding experiences, implemented UI enhancements, and assisted with payment integrations. Gained hands-on experience working with production codebases, REST APIs, Git, and collaborative development workflows.",
+  },
 ];
