@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+/* Design tokens ported from the Stitch Tailwind config. */
+@theme {
+  --color-surface: #354638;
+  --color-on-surface: #F5F0E9;
+  --color-surface-container-low: #243427;
+  --color-surface-container: #3D5141;
+  --color-surface-container-high: #516353;
+  --color-on-surface-variant: #D8C7AC;
+  --color-primary: #D8C7AC;
+  --color-on-primary: #292321;
+  --color-secondary: #D99BAF;
+  --color-on-secondary: #292321;
+  --color-tertiary: #B89A5A;
+  --color-on-tertiary: #292321;
+  --color-outline: #839584;
+  --color-outline-variant: #516353;
+  --color-dark-moss: #354638;
+  --color-on-dark-moss: #F5F0E9;
+  --color-deep-sage: #3D5141;
+  --color-on-deep-sage: #F5F0E9;
+  --color-dusty-pink: #D99BAF;
+  --color-on-dusty-pink: #292321;
+  --color-soft-mauve: #A987A9;
+  --color-on-soft-mauve: #292321;
+  --color-warm-beige: #D8C7AC;
+  --color-on-warm-beige: #292321;
+  --color-antique-gold: #B89A5A;
+  --color-on-antique-gold: #292321;
+  --color-deep-plum: #38243D;
+  --color-on-deep-plum: #F5F0E9;
+  --color-espresso: #292321;
+  --color-on-espresso: #F5F0E9;
+  --color-espresso-elevated: #332C29;
+  --color-on-espresso-elevated: #F5F0E9;
+  --color-muted-taupe: #A89D91;
+  --color-on-muted-taupe: #292321;
+  --color-chartreuse: #CFE05B;
+  --color-on-chartreuse: #292321;
+  --color-parchment: #F3ECE0;
+  --color-on-parchment: #1E181D;
+  --color-parchment-deep: #EAE0D0;
+  --color-on-parchment-deep: #1E181D;
+  --color-ink: #1E181D;
+  --color-on-ink: #F3ECE0;
+  --color-burgundy: #6E2E40;
+  --color-on-burgundy: #F3ECE0;
+  --color-dusty-mauve-ink: #5C4359;
+  --color-on-dusty-mauve-ink: #F3ECE0;
+  --color-blush-paper: #F7EEF0;
+  --color-on-blush-paper: #292321;
+  --color-blush-card: #EFE1E5;
+  --color-on-blush-card: #292321;
+  --color-warm-white: #F5F0E9;
+  --color-on-warm-white: #292321;
+  --color-terracotta: #783422;
+  --color-on-terracotta: #F5F0E9;
+  --color-caramel: #6D441D;
+  --color-on-caramel: #F5F0E9;
+  --color-olive-muted: #404A34;
+  --color-on-olive-muted: #F5F0E9;
+  --color-success: #697C6B;
+  --color-on-success: #070707;
+  --color-warning: #C6A766;
+  --color-on-warning: #292321;
+  --color-error: #BA1A1A;
+  --color-on-error: #F5F0E9;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-arch: 120px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 40px;
+
+  --font-display: "Instrument Serif", serif;
+  --font-headline: "Instrument Serif", serif;
+  --font-title: "Manrope Variable", sans-serif;
+  --font-body: "Manrope Variable", sans-serif;
+  --font-label: "Manrope Variable", sans-serif;
+  --font-annotation: "Caveat Variable", cursive;
+
+  --text-display-lg: 72px;
+  --text-display-lg--line-height: 76px;
+  --text-display-lg--letter-spacing: -1.5px;
+  --text-display-lg--font-weight: 400;
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.5px;
+  --text-display-lg-mobile--font-weight: 400;
+  --text-display-md: 52px;
+  --text-display-md--line-height: 56px;
+  --text-display-md--letter-spacing: -1px;
+  --text-display-md--font-weight: 400;
+  --text-display-md-mobile: 30px;
+  --text-display-md-mobile--line-height: 34px;
+  --text-display-md-mobile--letter-spacing: -0.5px;
+  --text-display-md-mobile--font-weight: 400;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 400;
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 400;
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 34px;
+  --text-headline-md--letter-spacing: -0.25px;
+  --text-headline-md--font-weight: 400;
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--letter-spacing: 0.5px;
+  --text-title-lg--font-weight: 600;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 26px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 22px;
+  --text-body-md--letter-spacing: 0.1px;
+  --text-body-md--font-weight: 400;
+  --text-label-lg: 12px;
+  --text-label-lg--line-height: 16px;
+  --text-label-lg--letter-spacing: 1.8px;
+  --text-label-lg--font-weight: 600;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 1.4px;
+  --text-label-sm--font-weight: 500;
+  --text-annotation-md: 20px;
+  --text-annotation-md--line-height: 24px;
+  --text-annotation-md--letter-spacing: 0px;
+  --text-annotation-md--font-weight: 500;
+
+  --ease-card-hover: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  button:not(:disabled), select, label[for] { cursor: pointer; }
+  [hidden] { display: none !important; }
+  section[id], div[id], article[id], aside[id] { scroll-margin-top: 88px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+html[data-motion="quiet"] { scroll-behavior: auto; }
+
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+/* Reduced motion: system preference, or the homepage "Quiet Mode" toggle. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+html[data-motion="quiet"] *, html[data-motion="quiet"] *::before, html[data-motion="quiet"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}

@@ -1,0 +1,29 @@
+/* Scrapbook Photo Tilt & Hover */
+    .polaroid-tilt-left {
+      transform: rotate(-2deg);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .polaroid-tilt-left:hover {
+      transform: rotate(0deg) translateY(-4px);
+    }
+    .polaroid-tilt-right {
+      transform: rotate(1.8deg);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .polaroid-tilt-right:hover {
+      transform: rotate(0deg) translateY(-4px);
+    }
+
+    /* Decorative Washi Tape Strip */
+    .washi-tape {
+      background-color: rgba(217, 155, 175, 0.55);
+      border-left: 1px dashed rgba(41, 35, 33, 0.25);
+      border-right: 1px dashed rgba(41, 35, 33, 0.25);
+    }
+
+    .pick-row {
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+    }
+    .pick-row:hover {
+      transform: translateX(4px);
+    }

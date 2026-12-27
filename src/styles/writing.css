@@ -1,0 +1,30 @@
+/* Newspaper Drop Cap */
+    .editorial-dropcap::first-letter {
+      font-family: "Instrument Serif", serif;
+      font-size: 3.6rem;
+      line-height: 0.85;
+      float: left;
+      padding-right: 0.65rem;
+      padding-top: 0.25rem;
+      color: #38243D;
+    }
+
+    /* Thoughtful Editorial Link Hover */
+    .article-link-title {
+      background-image: linear-gradient(#6E2E40, #6E2E40);
+      background-size: 0% 1px;
+      background-position: 0 100%;
+      background-repeat: no-repeat;
+      transition: background-size 0.3s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s ease;
+    }
+    .group:hover .article-link-title,
+    .article-link-title:hover {
+      background-size: 100% 1px;
+    }
+
+    .archive-row {
+      transition: background-color 0.2s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .archive-row:hover {
+      transform: translateX(4px);
+    }

@@ -1,0 +1,241 @@
+import type { Experience, Project } from "@/types/content";
+
+export const profile = {
+  role: "ADETOLA / Software Engineer",
+  years: "03+ Years Experience",
+  headline: {
+    before: "Building thoughtful",
+    accent: "digital experiences",
+    after: "with engineering precision."
+  },
+  summary: "Frontend engineer with 3+ years of experience building web applications, product interfaces, and internal tools. Passionate about scalable architecture, thoughtful user experiences, and growing beyond the frontend. Open to frontend and full-stack engineering opportunities.", aboutTitle: "Practice & Perspective",
+  aboutNote: "systems thinker, detail obsessed",
+  about: "I'm a software engineer with 3+ years of experience building web applications, primarily with React, TypeScript, and Next.js. I enjoy turning complex ideas into thoughtful, accessible interfaces and building products that are as functional as they are intuitive.",
+
+  aside: "Beyond code, I'm a writer, an enthusiastic food lover, and someone with too many interests to count. I enjoy reading, exploring ideas, watching films, and finding creative ways to bring things to life.",
+  stats: [
+    { value: "03+", label: "Years Engineering" },
+    { value: "10+", label: "Production Launches" },
+    { value: "03", label: "Design Systems Led" },
+  ],
+  stackNote: "Technologies arranged by how I use them to take ideas from architecture to production.",
+  projectsNote: "hover to inspect architecture notes",
+  contact: {
+    before: "Let’s build something", accent: "intentional", after: "together.",
+    body: "Whether you are hiring for a product engineering team or want to collaborate on a thoughtful web experience, my inbox is always open.",
+  },
+  footerNote: "there is more beyond the workshop",
+};
+
+export const stack = [
+  {
+    title: "Frontend & UI",
+    items: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Material UI",
+      "Tailwind CSS",
+      "Framer Motion",
+    ],
+  },
+  {
+    title: "State & Data",
+    items: [
+      "Redux Toolkit",
+      "RTK Query",
+      "REST APIs",
+      "Axios",
+    ],
+  },
+  {
+    title: "Backend & Learning",
+    items: [
+      "Go",
+      "Node.js",
+      "MongoDB",
+    ],
+  },
+  {
+    title: "Tools & Workflow",
+    items: [
+      "Git",
+      "GitHub",
+      "Figma",
+      "Vercel",
+    ],
+  },
+];
+
+
+export const projects: Project[] = [
+  {
+    id: "wawe",
+    title: "What Are We Eating?",
+    kind: "Personal Project",
+    year: "2026",
+    summary:
+      "An AI-powered meal discovery app that suggests meals based on available ingredients, food preferences, and personal goals. Features personalized meal suggestions and pantry management, making meal planning more accessible and culturally relevant.",
+    role:
+      "Built an AI-powered meal discovery experience with personalized recommendations and pantry management.",
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "MongoDB",
+      "Mongoose",
+      "Anthropic API",
+      "Google Gemini",
+    ],
+    image: "/wawe.png",
+    url: "https://what-are-eating.vercel.app/",
+    repoUrl: "https://github.com/AdetolaEsther/WAWE",
+  },
+  {
+    id: "holyfield",
+    title: "Holyfield Medical Clinic",
+    kind: "Healthcare Platform",
+    year: "2026",
+    summary:
+      "A hospital management platform designed to streamline appointment scheduling, patient records, and administrative workflows through responsive interfaces and reusable frontend components.",
+    role:
+      "Developed responsive frontend interfaces and reusable components for healthcare management workflows.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+    ],
+    image: "/Screenshot 2026-05-13 at 3.54.58 AM.png",
+    url: "https://holyfield-system.vercel.app/",
+    repoUrl: "https://github.com/AdetolaEsther/Holyfield-system",
+  },
+  {
+    id: "habitat",
+    title: "Habitat",
+    kind: "Web Application",
+    year: "2025",
+    summary:
+      "A habit-tracking platform combining personal progress tracking, community engagement, and guided onboarding in an interactive, responsive experience.",
+    role:
+      "Built reusable UI components, responsive layouts, and interactive onboarding experiences.",
+    stack: [
+      "React",
+      "Next.js",
+      "Material UI",
+      "TypeScript",
+      "Framer Motion",
+      "Driver.js",
+    ],
+    image: "/Habitat.png",
+    url: "https://habitat-chi.vercel.app/",
+    repoUrl: "https://github.com/AdetolaEsther/Habitat",
+  },
+  {
+    id: "velora",
+    title: "Velora Expense Tracker",
+    kind: "Personal Project",
+    year: "2025",
+    summary:
+      "A personal finance dashboard for tracking expenses, managing budgets, and monitoring financial activity, with authentication workflows and Google Calendar reminders.",
+    role:
+      "Developed the expense tracking interface and integrated supporting authentication and calendar functionality.",
+    stack: [
+      "Next.js",
+      "JavaScript",
+      "HTML",
+      "Figma",
+      "Google API",
+      "bcryptjs",
+    ],
+    image: "/velora expense tracker.png",
+    url: "https://velora-expense-tracker.vercel.app/",
+    repoUrl: "https://github.com/AdetolaEsther/Velora-Expense-Tracker",
+  },
+  {
+    id: "kanban",
+    title: "Kanban Board",
+    kind: "Productivity Tool",
+    year: "2025",
+    summary:
+      "A Jira-inspired project management dashboard featuring drag-and-drop task organisation, dynamic state management, and responsive project workflows.",
+    role:
+      "Implemented interactive task management, drag-and-drop functionality, and responsive layouts.",
+    stack: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "React DnD",
+    ],
+    image: "/kabanan.jpg",
+    url: "https://kanban-board-wheat-eta.vercel.app/",
+    repoUrl: "https://github.com/AdetolaEsther/kanban-board",
+  },
+  {
+    id: "digitfy",
+    title: "Digitfy",
+    kind: "Creative Tool",
+    year: "2024",
+    summary:
+      "A browser-based image processing application that recreates retro digital camera effects through canvas rendering and client-side image manipulation.",
+    role:
+      "Built image processing interactions and canvas-based visual effects.",
+    stack: [
+      "Svelte",
+      "JavaScript",
+      "Canvas API",
+    ],
+    image: "/digitfy-image.png",
+    url: "https://digitfy.vercel.app/",
+    repoUrl: "https://github.com/AdetolaEsther/digitfy",
+  },
+  {
+    id: "aronke",
+    title: "Aronke Jewellery Store",
+    kind: "E-commerce",
+    year: "2024",
+    summary:
+      "A responsive jewellery storefront focused on product discovery, visual presentation, and a seamless shopping experience across devices.",
+    role:
+      "Developed the storefront interface and responsive shopping experience.",
+    stack: [
+      "Svelte",
+      "JavaScript",
+      "CSS",
+    ],
+    image: "/Screenshot 2026-05-29 at 11.51.26 AM.png",
+    url: "https://aronke-co.vercel.app/",
+    repoUrl: "https://github.com/AdetolaEsther/aderonke.co",
+  },
+  {
+    id: "nueve",
+    title: "Nueve Residences",
+    kind: "Clone / Study Piece",
+    year: "2026",
+    summary:
+      "A frontend recreation of the Nueve Residences website, a vacation apartment rental platform in Greece, exploring animation, responsive layouts, and interactive visual styling.",
+    role:
+      "Recreated the visual experience, responsive layouts, and interactive animations.",
+    stack: [
+      "HTML",
+      "Tailwind CSS",
+      "TypeScript",
+      "Next.js",
+      "Framer Motion",
+    ],
+    image: "/Screenshot 2026-01-15 at 11.45.06.png",
+    url: "https://nueve-animated-web-clone-c5x1.vercel.app",
+    repoUrl: "https://github.com/AdetolaEsther/nueve-animated-web-clone",
+  },
+];
+
+
+export const experience: Experience[] = [
+  { id: "northstar", period: "2024 — Present", company: "Northstar Studio", role: "Senior Frontend Engineer", summary: "Leading frontend architecture and the shared component system across three core web applications, cutting bundle size by 28% and mentoring junior engineers." },
+  { id: "meridian", period: "2022 — 2024", company: "Meridian Labs", role: "Product Engineer", summary: "Built real-time collaborative workflows, GraphQL API integrations, and accessible data-dense interfaces in TypeScript and Next.js." },
+  { id: "folio", period: "2021 — 2022", company: "Folio Interactive", role: "Junior Software Engineer", summary: "Shipped editorial web experiences, custom interactive animations, and CMS-driven publishing tools for cultural and retail clients." },
+];

@@ -1,0 +1,139 @@
+/* Choreographed Entrance */
+    @keyframes fadeSlideUp {
+      0% { opacity: 1; transform: translateY(14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .anim-enter-1 { animation: fadeSlideUp 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) 0.05s both; }
+    .anim-enter-2 { animation: fadeSlideUp 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) 0.12s both; }
+    .anim-enter-3 { animation: fadeSlideUp 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) 0.2s both; }
+    .anim-enter-4 { animation: fadeSlideUp 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) 0.28s both; }
+    .anim-enter-5 { animation: fadeSlideUp 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.35s both; }
+
+    /* Perched Bird Idle Animations */
+    @keyframes birdHeadBob {
+      0%, 72%, 100% { transform: rotate(0deg); }
+      76% { transform: rotate(-10deg); }
+      82% { transform: rotate(8deg); }
+      88% { transform: rotate(-4deg); }
+    }
+    @keyframes birdWingFlutter {
+      0%, 60%, 100% { transform: rotate(0deg) scaleY(1); }
+      64% { transform: rotate(-14deg) scaleY(1.08); }
+      68% { transform: rotate(2deg) scaleY(0.96); }
+      72% { transform: rotate(-10deg) scaleY(1.05); }
+    }
+    @keyframes birdShift {
+      0%, 80%, 100% { transform: translateX(0px) translateY(0px); }
+      84% { transform: translateX(2px) translateY(-2px); }
+      90% { transform: translateX(0px) translateY(0px); }
+    }
+    .bird-body-group {
+      animation: birdShift 5.6s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .bird-head-group {
+      animation: birdHeadBob 4.8s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: 40% 75%;
+    }
+    .bird-wing-group {
+      animation: birdWingFlutter 4.2s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: 20% 25%;
+    }
+
+    /* Gentle Botanical Sway */
+    @keyframes botanicalSway {
+      0%, 100% { transform: rotate(-1.5deg); }
+      50% { transform: rotate(2deg); }
+    }
+    .botanical-sway {
+      animation: botanicalSway 7s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: bottom center;
+    }
+
+    /* Destination-Specific Hover Personalities */
+    .door-workshop {
+      transform: rotate(-1.2deg);
+      transition: transform 0.42s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+      transform-style: preserve-3d;
+    }
+    .door-writing {
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+    }
+    .door-writing:hover,
+    .door-writing:focus-visible {
+      transform: translateY(-6px);
+    }
+    .door-writing .writing-reveal {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .door-writing:hover .writing-reveal,
+    .door-writing:focus-visible .writing-reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .door-girlhood {
+      transform: rotate(1.4deg);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .door-girlhood:hover {
+      transform: rotate(0deg) translateY(-6px);
+    }
+    .door-girlhood:hover .girlhood-star-1 {
+      transform: rotate(45deg) scale(1.25) translate(-3px, -4px);
+    }
+    .door-girlhood:hover .girlhood-star-2 {
+      transform: rotate(-35deg) scale(1.15) translate(4px, 3px);
+    }
+    .girlhood-star-1, .girlhood-star-2 {
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .door-kitchen {
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .door-kitchen:hover {
+      transform: translateY(-6px);
+    }
+    .door-kitchen:hover .kitchen-sprig {
+      transform: rotate(10deg) translateY(-4px);
+    }
+    .kitchen-sprig {
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      transform-box: fill-box;
+      transform-origin: bottom center;
+    }
+
+    .door-miscellany {
+      transform: rotate(-1.5deg);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .door-miscellany:hover {
+      transform: rotate(0.5deg) translateY(-5px);
+    }
+    .door-miscellany:hover .misc-orbit {
+      transform: rotate(22deg) scale(1.06);
+    }
+    .misc-orbit {
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    /* Bird Flight Overlay */
+    @keyframes birdFlyAcross {
+      0% { transform: translate(0, 0) scale(1) rotate(-8deg); opacity: 1; }
+      45% { transform: translate(38vw, 184px) scale(1.35) rotate(6deg); opacity: 1; }
+      100% { transform: translate(82vw, -81px) scale(0.9) rotate(-12deg); opacity: 0; }
+    }
+    .bird-flying {
+      animation: birdFlyAcross 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
