@@ -6,7 +6,7 @@ export const diary = {
   intro: "A digital scrapbook for books, cinema, music on repeat, 35mm photo dumps, morning runs, and getting dressed for no particular reason.",
   motto: "“curated, nostalgic & slightly unedited”",
   featured: {
-    image: images.doorGirlhood, alt: "Silk ribbon, 35mm film strip, and pearl editorial still life",
+    image: "../girlhood.jpg", alt: "Silk ribbon, 35mm film strip, and pearl editorial still life",
     caption: "film rolls, silk & Sunday mornings",
     title: "“Past Lives” & the Quiet Art of Rewatching",
     body: "I watched it twice in one weekend with a pot of spiced hibiscus tea. Few films capture how memory lives inside ordinary city walks and unspoken sentences.",
@@ -37,5 +37,5 @@ export const photos = [
 
 export const extraPhotos = [
   { src: images.flatlay, alt: "Cream linen shirt, silk scarf, and gold hoops flatlay", caption: "packing light for a weekend away" },
-  { src: images.doorKitchen, alt: "Golden cardamom pastry on stoneware plate", caption: "fresh out of the oven before friends arrived" },
+  // { src: images.doorKitchen, alt: "Golden cardamom pastry on stoneware plate", caption: "fresh out of the oven before friends arrived" },
 ];
