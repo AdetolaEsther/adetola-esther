@@ -10,11 +10,11 @@ import "@/styles/girlhood.css";
 
 export const metadata: Metadata = { title: "The Girlhood Files" };
 
-const nav = [["currently", "Currently Into"], ["photo-diaries", "Photo Diaries"], ["reading", "Reading List"], ["watchlist", "Watchlist"], ["repeat", "On Repeat"], ["out-about", "Out & About"], ["style", "Style Files"]];
+const nav = [["currently", "Currently Into"], ["photo-diaries", "Photo Diaries"], ["reading", "Reading List"], ["watchlist", "Watchlist"], ["repeat", "On Repeat"], ["kitchen", "Kitchen"], ["out-about", "Out & About"], ["style", "Style Files"], ["plans", "Plans"]];
 const footerLink = "font-label text-label-sm uppercase text-deep-plum transition-colors hover:text-burgundy";
 
 export default function GirlhoodPage() {
-  const { featured, running, style } = diary;
+  const { featured, running, style, kitchen, plans } = diary;
   return (
     <div className="relative min-h-screen overflow-x-clip bg-blush-paper font-body text-on-blush-paper selection:bg-dusty-pink selection:text-espresso">
       <div className="relative z-10 mx-auto max-w-[1360px] px-gutter-lg md:px-page-margin">
@@ -49,8 +49,11 @@ export default function GirlhoodPage() {
             <div className="relative flex justify-center lg:col-span-5">
               <div className="polaroid-tilt-left relative w-full max-w-sm border border-espresso/25 bg-warm-white p-gutter-md pb-gutter-xl">
                 <div className="washi-tape absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 -rotate-2" aria-hidden="true" />
-                <img src={featured.image} alt={featured.alt} className="h-80 w-full border border-espresso/15 object-cover" />
-                <p className="pt-gutter-md text-center font-annotation text-annotation-md text-espresso">{featured.caption}</p>
+                <img
+                  src="/archives.jpg"
+                  alt={featured.alt}
+                  className="h-80 w-full border border-espresso/15 object-cover"
+                />                <p className="pt-gutter-md text-center font-annotation text-annotation-md text-espresso">{featured.caption}</p>
               </div>
             </div>
             <div className="flex flex-col gap-gutter-xl lg:col-span-7">
@@ -78,6 +81,61 @@ export default function GirlhoodPage() {
 
           <PhotoDiaries />
           <Picks />
+          <section
+            id="kitchen"
+            aria-labelledby="kitchen-heading"
+            className="flex flex-col gap-gutter-md border-b border-deep-plum/20 py-section"
+          >
+            <span className="font-label text-label-sm uppercase text-burgundy">
+              From the Kitchen
+            </span>
+
+            <h2
+              id="kitchen-heading"
+              className="font-headline text-headline-lg text-deep-plum"
+            >
+              {kitchen.title}
+            </h2>
+
+            <p className="max-w-xl text-pretty text-body-md text-espresso">
+              {kitchen.body}
+            </p>
+
+            <div className="grid grid-cols-1 gap-gutter-md sm:grid-cols-2 lg:grid-cols-3">
+              {kitchen.gallery.map((item, index) => (
+                <figure key={`${item.name}-${index}`} className="group flex flex-col gap-gutter-xs">
+                  <div className="overflow-hidden bg-warm-white">
+                    {item.type === "video" ? (
+                      <video
+                        src={item.image}
+                        controls
+                        playsInline
+                        preload="metadata"
+                        className="aspect-[4/5] w-full object-cover"
+                        aria-label={item.name}
+                      />
+                    ) : (
+                      <img
+                        src={item.image}
+                        alt={item.name}
+                        loading="lazy"
+                        className="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                      />
+                    )}
+                  </div>
+
+                  <figcaption className="flex flex-col gap-1">
+                    <span className="font-headline text-headline-sm text-deep-plum">
+                      {item.name}
+                    </span>
+                    <span className="text-body-sm text-espresso/70">
+                      {item.caption}
+                    </span>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
 
           <section className="grid grid-cols-1 items-start gap-gutter-xl py-section lg:grid-cols-12">
             <article id="out-about" className="flex flex-col gap-gutter-md border border-deep-plum/20 bg-blush-card p-gutter-xl lg:col-span-6">
@@ -97,6 +155,19 @@ export default function GirlhoodPage() {
               <p className="text-pretty text-body-md text-espresso">{style.body}</p>
               <span className="font-annotation text-annotation-md text-burgundy">{style.note}</span>
             </article>
+          </section>
+
+          <section id="plans" aria-labelledby="plans-heading" className="flex flex-col gap-gutter-md border-t border-deep-plum/20 py-section">
+            <span className="font-label text-label-sm uppercase text-burgundy">What&apos;s Next</span>
+            <h2 id="plans-heading" className="font-headline text-headline-lg text-deep-plum">{plans.title}</h2>
+            <ul className="flex flex-col">
+              {plans.items.map((plan) => (
+                <li key={plan.when} className="flex flex-col gap-gutter-xs border-b border-deep-plum/15 py-gutter-md sm:flex-row sm:items-baseline sm:gap-gutter-lg">
+                  <span className="font-annotation text-annotation-md text-burgundy sm:w-32">{plan.when}</span>
+                  <p className="text-body-md text-espresso">{plan.text}</p>
+                </li>
+              ))}
+            </ul>
           </section>
         </main>
 

@@ -1,6 +1,6 @@
-import { ArrowRight, ArrowUpRight, Compass, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Sparkles } from "lucide-react";
 import Link from "next/link";
-import { Arrow, Bottom, Sprig, Star1, Star2, Top, Underline } from "@/components/home/Decor";
+import { Arrow, Bottom, Star1, Star2, Top, Underline } from "@/components/home/Decor";
 import { DoorLink } from "@/components/home/DoorLink";
 import { FlightProvider, Perch } from "@/components/home/FlightProvider";
 import { MotionToggle } from "@/components/home/MotionToggle";
@@ -104,7 +104,7 @@ export default function HomePage() {
                 </div>
               </DoorLink>
 
-              <DoorLink href="/kitchen" className="door-kitchen flex flex-col items-center gap-gutter-lg rounded-t-arch rounded-b-sm border border-antique-gold bg-warm-beige p-gutter-xl text-on-warm-beige sm:flex-row md:col-span-6 md:col-start-2">
+              {/* <DoorLink href="/kitchen" className="door-kitchen flex flex-col items-center gap-gutter-lg rounded-t-arch rounded-b-sm border border-antique-gold bg-warm-beige p-gutter-xl text-on-warm-beige sm:flex-row md:col-span-6 md:col-start-2">
                 <Sprig />
                 <div className="h-52 w-full shrink-0 overflow-hidden rounded-t-arch rounded-b-xs border border-espresso sm:w-52">
                   <img src="/cooking.jpg" alt={doors.kitchen.alt} className={cover} />                </div>
@@ -134,7 +134,7 @@ export default function HomePage() {
                   <span className="font-label text-label-lg uppercase text-warm-white">{doors.miscellany.cta}</span>
                   <Compass size={18} className="text-antique-gold" aria-hidden />
                 </div>
-              </DoorLink>
+              </DoorLink> */}
             </section>
           </main>
 

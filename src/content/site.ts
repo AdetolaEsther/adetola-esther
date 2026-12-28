@@ -3,7 +3,6 @@ import type { Room } from "@/types/content";
 export const site = {
   name: "ADETOLA",
   description: "A personal digital world.",
-  sampleContent: false
 };
 
 export const rooms: Room[] = [

@@ -3,9 +3,7 @@
 import { X } from "lucide-react";
 import { useState } from "react";
 import { Modal } from "@/components/ui/Modal";
-import { books } from "@/content/girlhood/books";
-import { music } from "@/content/girlhood/music";
-import { watchlist } from "@/content/girlhood/watchlist";
+import { books, watchlist, music } from "@/content/girlhood/diary";
 import type { Book, Note } from "@/types/content";
 
 const statusStyle: Record<Book["status"], string> = {
@@ -69,11 +67,41 @@ export function Picks() {
         </div>
         <div className="grid grid-cols-1 gap-gutter-lg md:grid-cols-3">
           {music.map((track) => (
-            <button key={track.title} type="button" onClick={() => show({ type: "Album", title: track.fullTitle, note: track.note })} className="flex flex-col gap-gutter-xs border border-soft-mauve/40 p-gutter-lg text-left transition-colors hover:border-dusty-pink">
-              <span className="font-label text-label-sm uppercase text-dusty-pink">{track.label}</span>
-              <span className="font-headline text-headline-md text-warm-white">{track.title}</span>
-              <span className="text-body-md text-warm-beige">{track.byline}</span>
-            </button>
+            <div
+              key={track.title}
+              className="flex flex-col gap-gutter-xs border border-soft-mauve/40 p-gutter-lg transition-colors hover:border-dusty-pink"
+            >
+              <span className="font-label text-label-sm uppercase text-dusty-pink">
+                {track.label}
+              </span>
+
+              <span className="font-headline text-headline-md text-warm-white">
+                {track.title}
+              </span>
+
+              <span className="text-body-md text-warm-beige">
+                {track.byline}
+              </span>
+
+              <iframe
+                src={track.embedUrl}
+                width="100%"
+                height="352"
+                style={{ borderRadius: "12px", border: 0 }}
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"
+                title={`Listen to ${track.fullTitle} on Spotify`}
+              />
+
+              <a
+                href={track.spotifyUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-body-sm text-dusty-pink transition-opacity hover:opacity-70"
+              >
+                Open in Spotify ↗
+              </a>
+            </div>
           ))}
         </div>
       </section>

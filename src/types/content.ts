@@ -26,8 +26,15 @@ export interface ArchiveEntry extends Article {
 export interface Note { type: string; title: string; note: string }
 export interface Book { title: string; author: string; genre: string; status: "Favourite" | "Finished" | "Reading"; note: string }
 export interface Watch { title: string; fullTitle: string; byline: string; type: "Film" | "Series"; rating: string; note: string }
-export interface Track { label: string; title: string; byline: string; fullTitle: string; note: string }
-
+export type Track = {
+  label: string;
+  title: string;
+  byline: string;
+  fullTitle: string;
+  note: string;
+  embedUrl: string;
+  spotifyUrl: string;
+};
 export const recommendationCategories = ["Books", "Movies & TV", "Music", "Places & Experiences", "Fashion & Style", "Other"] as const;
 export interface RecommendationInput { category: string; title: string; why: string; name: string }
 
