@@ -2,7 +2,6 @@ import { ArrowLeft } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Gallery } from "@/components/kitchen/Gallery";
-import { Grain } from "@/components/shared/Grain";
 import { BackToTop } from "@/components/ui/BackToTop";
 import "@/styles/kitchen.css";
 
@@ -14,7 +13,6 @@ const rooms = [["/", "← ADETOLA’s World"], ["/workshop", "Workshop"], ["/wri
 export default function KitchenPage() {
   return (
     <div className="relative min-h-screen overflow-x-clip bg-warm-beige font-body text-on-warm-beige selection:bg-terracotta selection:text-warm-white">
-      <Grain id="kitchenGrain" frequency={0.8} />
       <div className="relative z-10 mx-auto max-w-[1360px] px-gutter-lg md:px-page-margin">
         <header className="flex flex-col gap-gutter-md pb-gutter-md pt-gutter-lg">
           <div className="flex flex-wrap items-center justify-between gap-gutter-sm">

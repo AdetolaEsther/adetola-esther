@@ -4,7 +4,6 @@ import { miscItems } from "@/content/miscellany";
 
 export const metadata: Metadata = { title: "Miscellany" };
 
-/** Holding page until the Miscellany design is supplied. */
 export default function MiscellanyPage() {
   return (
     <main className="min-h-screen bg-deep-sage px-gutter-lg py-section text-on-deep-sage md:px-page-margin">

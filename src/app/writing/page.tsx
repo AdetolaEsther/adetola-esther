@@ -1,7 +1,7 @@
-import { ArrowLeft, ArrowRight, ArrowUpRight, User } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import { Grain } from "@/components/shared/Grain";
 import { SmartLink } from "@/components/shared/SmartLink";
 import { BackToTop } from "@/components/ui/BackToTop";
 import { Archive } from "@/components/writing/Archive";
@@ -25,7 +25,6 @@ const elsewhere = [
 export default function WritingPage() {
   return (
     <div className="relative min-h-screen overflow-x-clip bg-parchment font-body text-on-parchment selection:bg-deep-plum selection:text-parchment">
-      <Grain id="newsprintGrain" opacity={0.035} />
       <div className="relative z-10 mx-auto max-w-[1360px] px-gutter-lg md:px-page-margin">
         <header className="flex flex-col gap-gutter-md pb-gutter-md pt-gutter-lg">
           <div className="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-deep-plum/25 pb-gutter-sm">
@@ -159,9 +158,14 @@ export default function WritingPage() {
           <section id="author" aria-labelledby="author-heading" className="grid grid-cols-1 items-start gap-gutter-xl py-section lg:grid-cols-12">
             <div className="flex flex-col items-start gap-gutter-xl sm:flex-row lg:col-span-7">
               <div className="flex h-56 w-44 shrink-0 flex-col border border-deep-plum bg-parchment-deep p-gutter-sm">
-                <div className="flex h-full w-full flex-col items-center justify-center gap-gutter-xs border border-deep-plum/30">
-                  <User size={64} strokeWidth={1} className="text-deep-plum opacity-80" aria-hidden />
-                  <span className="font-annotation text-annotation-md text-burgundy">portrait</span>
+                <div className="h-full w-full overflow-hidden border border-deep-plum/30">
+                  <Image
+                    src="/me1.png"
+                    alt="Portrait of Adetola"
+                    width={600}
+                    height={800}
+                    className="h-full w-full object-cover"
+                  />
                 </div>
               </div>
               <div className="flex flex-col gap-gutter-md">

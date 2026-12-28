@@ -4,7 +4,6 @@ import Link from "next/link";
 import { PhotoDiaries } from "@/components/girlhood/PhotoDiaries";
 import { Picks } from "@/components/girlhood/Picks";
 import { RecommendationCorner } from "@/components/girlhood/RecommendationCorner";
-import { Grain } from "@/components/shared/Grain";
 import { BackToTop } from "@/components/ui/BackToTop";
 import { diary } from "@/content/girlhood/diary";
 import "@/styles/girlhood.css";
@@ -18,7 +17,6 @@ export default function GirlhoodPage() {
   const { featured, running, style } = diary;
   return (
     <div className="relative min-h-screen overflow-x-clip bg-blush-paper font-body text-on-blush-paper selection:bg-dusty-pink selection:text-espresso">
-      <Grain id="diaryGrain" />
       <div className="relative z-10 mx-auto max-w-[1360px] px-gutter-lg md:px-page-margin">
         <header className="flex flex-col gap-gutter-md border-b border-deep-plum/25 pb-gutter-md pt-gutter-lg">
           <div className="flex flex-wrap items-center justify-between gap-gutter-sm">
